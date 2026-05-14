@@ -31,7 +31,7 @@ validateImageExtension("logo.svg"); //false
       </tr>
     </thead>
     <tbody>
-      <tr>
+      <tr dir="rtl">
         <td>validateImageExtention</td>
         <td>وظیفه برسی کردن فرمت فایل عکسی را دارد اگر فرمت فایل ["png","jpg"]باشه true بر میگرداند د غیر این صورت false</td>
       </tr>
