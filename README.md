@@ -23,3 +23,17 @@ import{validateImageExtension} from "persian_validation";
 validateImageExtension("logo.png"); //true
 validateImageExtension("logo.svg"); //false
 ```
+  <table>
+    <thead>
+      <tr>
+        <th>توابع</th>
+        <th>توضیحات</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>validateImageExtention</td>
+        <td>وظیفه برسی کردن فرمت فایل عکسی را دارد اگر فرمت فایل ["png","jpg"]باشه true بر میگرداند د غیر این صورت false</td>
+      </tr>
+    </tbody>
+  </table>
